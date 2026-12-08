@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Highmyscore: +2 tuition, entrance preparation and career counseling in Kathmandu.">
+  <title>Highmyscore | A higher score</title>
+  <link rel="icon" href="images/logo.webp">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="index.html"><img class="logo" src="images/logo.webp" alt="Highmyscore home" width="70" height="60"></a>
+    <a class="whatsapp" href="https://wa.me/9779762860376" target="_blank" rel="noopener">WhatsApp 9762860376</a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="#programs">Programs</a>
+      <a href="#subjects">Subjects</a>
+      <a href="entrances.html">Popular Entrances</a>
+      <a href="practice.html">Practice Questions</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="button" href="#register">Register now</a>
+  </header>
+
+  <main>
+
+    <!-- Top bar: location, moving text and programs -->
+    <section class="top-bar">
+      <label class="location">
+        Your learning centre
+        <select name="Centre" form="register-form">
+          <option value="">Choose your location</option>
+          <option>Samakhushi</option>
+          <option>Kalanki</option>
+          <option>Sukedhara</option>
+          <option>Gaushala</option>
+          <option>Tinkune</option>
+          <option>Gwarko</option>
+          <option>Kalimati</option>
+        </select>
+      </label>
+
+      <!-- The text is written twice so that it loops smoothly -->
+      <div class="moving-text">
+        <div class="moving-track">
+          <p>
+            <span><b>Physics</b> is now easy for you</span>
+            <span>Build your skills. <b class="blue">Achieve higher scores.</b></span>
+            <span>Math is <b class="gold">Nowhere Difficult</b> for you</span>
+          </p>
+          <p aria-hidden="true">
+            <span><b>Physics</b> is now easy for you</span>
+            <span>Build your skills. <b class="blue">Achieve higher scores.</b></span>
+            <span>Math is <b class="gold">Nowhere Difficult</b> for you</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="bachelors">
+        <h2>Bachelor’s programs</h2>
+        <a href="entrances.html#engineering">Engineering</a>
+        <a href="entrances.html#it">IT</a>
+        <a href="entrances.html#management">Management</a>
+        <a href="entrances.html#ca">CA</a>
+        <a href="entrances.html#healthcare">MBBS &amp; Healthcare</a>
+      </div>
+    </section>
+
+    <!-- Hero -->
+    <section class="hero">
+      <form class="register-box" id="register-form">
+        <h2 id="register">Find your class.</h2>
+        <p>Start with a few details.</p>
+
+        <label>Full name
+          <input type="text" name="Name" autocomplete="name" required>
+        </label>
+        <label>Email address
+          <input type="email" name="Email" autocomplete="email" required>
+        </label>
+        <label>Mobile number
+          <input type="tel" name="Mobile" autocomplete="tel" pattern="[0-9+ \-]{7,20}" title="Enter 7 to 20 digits" required>
+        </label>
+        <label>I’m looking for
+          <select name="Looking for" id="looking-for" required>
+            <option value="">Choose your next step</option>
+            <option>+2 subject tuition</option>
+            <option>Entrance preparation</option>
+            <option>Career counseling</option>
+          </select>
+        </label>
+        <!-- JavaScript shows this box and fills in its options -->
+        <label id="choice-box" hidden>Choose one
+          <select name="Choice" id="choice"></select>
+        </label>
+
+        <button class="button" type="submit">Review registration</button>
+      </form>
+
+      <div class="hero-text">
+        <p class="badge">Learning &amp; guidance in Nepal</p>
+        <p class="small-text">+2 &amp; Bachelor’s preparation</p>
+        <h1>The more you need,<br>The better we guide,<br>The <em>higher</em> you get.</h1>
+        <p>Focused classes. Expert educators.<br>A clearer path forward.</p>
+        <a class="button outline" href="#programs">Explore your options</a>
+        <a class="button" href="videos.html">▶ Find Demo Videos</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/students.webp" alt="Two students holding books" width="880" height="1100" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- Academic background: the chosen answer is sent with the form -->
+    <section class="background">
+      <p class="label">Your academic background</p>
+      <h2>Where are you starting from?</h2>
+      <p>Choose what you’re studying, or have completed, at +2 level.</p>
+      <div class="background-options">
+        <label><input type="radio" name="Background" value="NEB +2" form="register-form" checked> NEB +2 <small>Nepal board</small></label>
+        <label><input type="radio" name="Background" value="CBSE +2" form="register-form"> CBSE +2 <small>CBSE curriculum</small></label>
+        <label><input type="radio" name="Background" value="A levels" form="register-form"> A levels <small>Advanced level</small></label>
+        <label><input type="radio" name="Background" value="International" form="register-form"> International <small>Other qualifications</small></label>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="programs" id="programs">
+      <p class="label">A direction that fits you</p>
+      <h2>Choose your next step</h2>
+      <p>A subject to strengthen. An entrance to prepare for. A future to explore.</p>
+      <div class="three-columns">
+        <article class="purple-card">
+          <img src="images/tuition.svg" alt="" width="330" height="180" loading="lazy">
+          <h3>+2 subject tuition</h3>
+          <p>Find support in the subjects you want to understand better, with your academic background in mind.</p>
+          <a class="button outline" href="#subjects">Find my subject</a>
+        </article>
+        <article class="blue-card">
+          <img src="images/entrances.svg" alt="" width="330" height="180" loading="lazy">
+          <h3>Entrance preparation</h3>
+          <p>Explore engineering, IT, management, accountancy and healthcare preparation options.</p>
+          <a class="button outline" href="entrances.html">Choose my entrance</a>
+        </article>
+        <article class="gold-card">
+          <img src="images/career.svg" alt="" width="330" height="180" loading="lazy">
+          <h3>Career counseling</h3>
+          <p>Explore your interests, study options, and career goals with guidance tailored to your next step.</p>
+          <a class="button outline" href="#careers">Explore careers</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Careers -->
+    <section id="careers">
+      <p class="label">Explore your possibilities</p>
+      <h2>Featured career options</h2>
+      <p>Discover a direction that matches your interests.</p>
+      <div class="four-columns">
+        <article class="career-card">
+          <img src="images/technology.svg" alt="" width="108" height="96" loading="lazy">
+          <h3>Computing &amp; technology</h3>
+          <p>Build software, work with data and solve real problems.</p>
+          <details>
+            <summary>Explore career</summary>
+            <p>Become a software developer, IT support specialist or data analyst. Look at BSc CSIT, BIT and BCA.</p>
+          </details>
+        </article>
+        <article class="career-card">
+          <img src="images/finance-career.svg" alt="" width="108" height="96" loading="lazy">
+          <h3>Finance &amp; accounting</h3>
+          <p>Explore financial analysis, accounting and investment.</p>
+          <details>
+            <summary>Explore career</summary>
+            <p>Work in accounting, banking or investment. Start with Accounting, Finance, Economics and Maths.</p>
+          </details>
+        </article>
+        <article class="career-card">
+          <img src="images/business.svg" alt="" width="108" height="96" loading="lazy">
+          <h3>Business &amp; management</h3>
+          <p>Turn ideas into businesses and learn to lead teams.</p>
+          <details>
+            <summary>Explore career</summary>
+            <p>Explore marketing, operations and running your own business. Look at BBA and BBM.</p>
+          </details>
+        </article>
+        <article class="career-card">
+          <img src="images/hospitality.svg" alt="" width="108" height="96" loading="lazy">
+          <h3>Hospitality &amp; tourism</h3>
+          <p>Create memorable experiences in hotels and travel.</p>
+          <details>
+            <summary>Explore career</summary>
+            <p>Work in hotels, food service or tourism. Look at BHM.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div>
+        <img src="images/logo.webp" alt="" width="140" height="120" loading="lazy">
+        <p class="label">More clarity. More possibility.</p>
+        <h2>Why Highmyscore?</h2>
+        <p>Every student’s next step looks different. Highmyscore brings +2 subject tuition, entrance preparation, and career counseling together, helping you find a direction that fits your goals.</p>
+        <a class="button outline" href="#subjects">Find your focus</a>
+      </div>
+      <div>
+        <img class="about-drawing" src="images/centres.svg" alt="" width="220" height="120" loading="lazy">
+        <h3>Your starting point matters.</h3>
+        <p>Begin with your curriculum and the subjects you want to strengthen.</p>
+        <h3>A clearer view of what’s next.</h3>
+        <p>Explore bachelor’s programs before choosing your entrance preparation path.</p>
+        <h3>Learning, closer to you.</h3>
+        <p>Choose from seven centres across Kathmandu and share your preferred location.</p>
+      </div>
+    </section>
+
+    <!-- Moving benefits -->
+    <section class="moving-text benefits">
+      <div class="moving-track">
+        <p>
+          <span>Expert educators <b>by your side</b></span>
+          <span>Proper <b>career guidance</b></span>
+          <span><b>Personal care</b></span>
+          <span>Easy and <b>simplified</b> teaching methods</span>
+        </p>
+        <p aria-hidden="true">
+          <span>Expert educators <b>by your side</b></span>
+          <span>Proper <b>career guidance</b></span>
+          <span><b>Personal care</b></span>
+          <span>Easy and <b>simplified</b> teaching methods</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Subjects: clicking one fills in the form -->
+    <section class="subjects" id="subjects">
+      <p class="label">Make it yours</p>
+      <h2>Choose your subject.</h2>
+      <p>Click a subject to add it to your registration form.</p>
+      <div class="subject-grid">
+        <a href="#register"><img src="images/physics.svg" alt="" width="25" height="25" loading="lazy">Physics</a>
+        <a href="#register"><img src="images/chemistry.svg" alt="" width="25" height="25" loading="lazy">Chemistry</a>
+        <a href="#register"><img src="images/maths.svg" alt="" width="25" height="25" loading="lazy">Maths</a>
+        <a href="#register"><img src="images/biology.svg" alt="" width="25" height="25" loading="lazy">Biology</a>
+        <a href="#register"><img src="images/accounting.svg" alt="" width="25" height="25" loading="lazy">Accounting</a>
+        <a href="#register"><img src="images/mat.svg" alt="" width="25" height="25" loading="lazy">MAT</a>
+        <a href="#register"><img src="images/finance.svg" alt="" width="25" height="25" loading="lazy">Finance</a>
+        <a href="#register"><img src="images/economics.svg" alt="" width="25" height="25" loading="lazy">Economics</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div>
+        <p class="label">A little more clarity</p>
+        <h2>Frequently asked questions.</h2>
+        <p>A few things to know before your next step.</p>
+        <img src="images/books.svg" alt="" width="300" height="164" loading="lazy">
+      </div>
+      <div>
+        <details>
+          <summary>What can I enquire about at Highmyscore?</summary>
+          <p>+2 subject tuition, entrance preparation and career counseling.</p>
+        </details>
+        <details>
+          <summary>Which +2 subjects can I select?</summary>
+          <p>Physics, Chemistry, Maths, Biology, Accounting, MAT, Finance and Economics.</p>
+        </details>
+        <details>
+          <summary>Can I enquire while studying +2 or after completing it?</summary>
+          <p>Yes. Choose the background you are studying or have completed.</p>
+        </details>
+        <details>
+          <summary>Where can I find fees, schedules and batch dates?</summary>
+          <p>Message us on WhatsApp to confirm the fee, timetable and start date.</p>
+        </details>
+        <details>
+          <summary>Does completing this form enrol me in a class?</summary>
+          <p>No. It lets you review and download your details. Nothing is sent online.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <span>Learning, closer to you.</span>
+    <a href="https://wa.me/9779762860376" target="_blank" rel="noopener">WhatsApp: 9762860376</a>
+    <span>Highmyscore</span>
+  </footer>
+
+  <!-- Pop-up that shows the registration details -->
+  <dialog id="review">
+    <h2>Review your details</h2>
+    <pre id="review-text"></pre>
+    <p>Nothing has been sent. Download a copy to keep or share.</p>
+    <a class="button" id="download" download="highmyscore-registration.txt">Download</a>
+    <button class="button outline" id="close-review">Edit details</button>
+  </dialog>
+
+</body>
+</html>
